@@ -3,6 +3,13 @@
 Medios de transmisión
 
 Cámaras IP
+
 NVR
+
 Protocolos
+
 Equipos auxiliares
+
+Aplicaciones móviles
+
+NVR basado en software
